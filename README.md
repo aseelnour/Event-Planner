@@ -6,6 +6,7 @@ A full-stack event hall booking and management platform built as a **TypeScript 
 [View Event Planner UI Design on Figma](https://www.figma.com/make/9zPP0HcOlqZEs1MfkmVVrk/Eventat-App-UI-Design?p=f&fullscreen=1)
 
 ![Node](https://img.shields.io/badge/node-%3E%3D20-339933?logo=node.js&logoColor=white)
+![React](https://img.shields.io/badge/React-20232A?logo=react&logoColor=61DAFB)
 ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?logo=typescript&logoColor=white)
 ![pnpm](https://img.shields.io/badge/pnpm-workspace-F69220?logo=pnpm&logoColor=white)
 ![MongoDB](https://img.shields.io/badge/MongoDB-47A248?logo=mongodb&logoColor=white)
